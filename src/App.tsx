@@ -3,7 +3,7 @@ import AdminLayout from './layouts/AdminLayout'
 import XePage from './pages/xe/XePage'
 import XeDetailPage from './pages/xe/XeDetailPage'
 import KieuXePage from './pages/kieu-xe/KieuXePage'
-import SoDoPage from './pages/so-do/SoDoPage'
+// import SoDoPage from './pages/so-do/SoDoPage'
 import DiaDiemPage from './pages/dia-diem/DiaDiemPage'
 import TuyenPage from './pages/tuyen/TuyenPage'
 import ChuyenPage from './pages/chuyen/ChuyenPage'
@@ -19,7 +19,7 @@ export default function App() {
                     <Route path="xe" element={<XePage />} />
                     <Route path="xe/:id" element={<XeDetailPage />} />
                     <Route path="kieu-xe" element={<KieuXePage />} />
-                    <Route path="so-do" element={<SoDoPage />} />
+                    {/* <Route path="so-do" element={<SoDoPage />} /> */}
                     <Route path="dia-diem" element={<DiaDiemPage />} />
                     <Route path="tuyen" element={<TuyenPage />} />
                     <Route path="chuyen" element={<ChuyenPage />} />

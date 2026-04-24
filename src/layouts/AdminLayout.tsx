@@ -4,7 +4,7 @@ import './AdminLayout.css'
 const navItems = [
     { to: '/xe', label: 'Quan ly xe' },
     { to: '/kieu-xe', label: 'Kieu xe' },
-    { to: '/so-do', label: 'So do ghe' },
+    // { to: '/so-do', label: 'So do ghe' },
     { to: '/chuyen', label: 'Quan ly chuyen' },
     { to: '/dia-diem', label: 'Dia diem' },
     { to: '/tuyen', label: 'Tuyen xe' },

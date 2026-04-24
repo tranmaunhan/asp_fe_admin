@@ -3,7 +3,7 @@
 // Khi deploy: thay giá trị tương ứng hoặc dùng file .env
 // ============================================================
 
-export const HOST_BACKEND = import.meta.env.VITE_BACKEND_URL ?? 'http://localhost:5000'
+export const HOST_BACKEND = import.meta.env.VITE_BACKEND_URL ?? 'http://103.176.179.139:10000'
 
 export const API = {
     // VehicleTypes
